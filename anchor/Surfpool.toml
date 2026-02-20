@@ -1,0 +1,8 @@
+[network]
+rpc_url = "https://api.mainnet-beta.solana.com"
+
+[programs]
+deploy = ["./target/deploy/voble.so"]
+
+[airdrop]
+amount = 100000000000

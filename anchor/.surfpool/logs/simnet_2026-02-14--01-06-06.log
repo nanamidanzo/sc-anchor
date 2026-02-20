@@ -1,0 +1,10 @@
+[2026-02-14--01-06-06 INFO actix_server::builder] starting 5 workers
+[2026-02-14--01-06-06 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-02-14--01-06-06 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-02-14--01-06-07 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-02-14--01-06-08 INFO surfpool::cli::simnet] Datasource connection successful. Epoch 925 / Slot index 427318 / Slot 400027318.
+[2026-02-14--01-06-08 INFO surfpool::cli::simnet] Account ZaikXX6zRGseZdyGnpdBaTkBdetDNgZcGEqzeZgAXtM updated.
+[2026-02-14--01-06-08 INFO surfpool::cli::simnet] Genesis airdrop successful ZaikXX6zRGseZdyGnpdBaTkBdetDNgZcGEqzeZgAXtM: 10000000000000
+[2026-02-14--01-06-08 INFO surfpool::cli::simnet] Transaction processed 5Rp7A3x2qjD59pUnZkk2MPZfXaZshrua8iVVTC9WbshwG9xGByrMTJLQbLWG7z4aqVsjN3TptHzYBv9JRz9r3xp9
+[2026-02-14--01-06-08 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [1]
+[2026-02-14--01-06-08 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success

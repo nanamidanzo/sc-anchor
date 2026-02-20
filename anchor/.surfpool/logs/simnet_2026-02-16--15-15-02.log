@@ -1,0 +1,676 @@
+[2026-02-16--15-15-02 INFO actix_server::builder] starting 5 workers
+[2026-02-16--15-15-02 INFO actix_server::server] Tokio runtime found; starting in existing Tokio runtime
+[2026-02-16--15-15-02 INFO actix_server::server] starting service: "actix-web-service-127.0.0.1:18488", workers: 5, listening on: 127.0.0.1:18488
+[2026-02-16--15-15-03 INFO parity_ws] Listening for new connections on 127.0.0.1:8900.
+[2026-02-16--15-15-03 INFO surfpool::cli::simnet] Datasource connection successful. Epoch 927 / Slot index 136242 / Slot 400600242.
+[2026-02-16--15-15-03 INFO surfpool::cli::simnet] Account FduPpewZj737R4W5Qng1F4virjANaa4h4XZTJenLx8bS updated.
+[2026-02-16--15-15-03 INFO surfpool::cli::simnet] Genesis airdrop successful FduPpewZj737R4W5Qng1F4virjANaa4h4XZTJenLx8bS: 10000000000000
+[2026-02-16--15-15-03 INFO surfpool::cli::simnet] Runbook 'deployment' execution started
+[2026-02-16--15-15-04 INFO txtx::svm::deploy_program] [Recovery Instructions] - An ephemeral authority account will be created and funded to write to the buffer account.
+[2026-02-16--15-15-04 INFO txtx::svm::deploy_program] [Recovery Instructions] - Please save the following information in case the deployment fails and the account needs to be recovered:
+[2026-02-16--15-15-04 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority public key: 7TkqXiZasU4kyWH8RaY7185EBcPuzenMzPwLsKSZSA4P
+[2026-02-16--15-15-04 INFO txtx::svm::deploy_program] [Recovery Instructions] - Ephemeral authority secret key: [190, 188, 180, 146, 118, 154, 53, 245, 98, 70, 29, 202, 156, 214, 161, 49, 97, 81, 196, 227, 9, 49, 155, 218, 242, 221, 46, 124, 251, 47, 231, 34, 96, 0, 201, 247, 50, 197, 162, 10, 170, 61, 118, 204, 173, 145, 138, 161, 173, 92, 79, 218, 39, 139, 133, 2, 158, 222, 216, 58, 31, 192, 144, 16]
+[2026-02-16--15-15-04 INFO txtx::svm::deploy_program] Pending - Sending transaction 1/1446
+[2026-02-16--15-15-04 INFO txtx::svm::deploy_program] Account Created - Ephemeral authority account created and funded to write to buffer
+[2026-02-16--15-15-04 INFO txtx::svm::deploy_program] [Recovery Instructions] - Creating program buffer account at pubkey 2vn6axgSqvRqmApmsyQYsG3hyRohv7bhR2wjozMfjB6A
+[2026-02-16--15-15-05 INFO txtx::svm::deploy_program] Account Created - Program buffer account created
+[2026-02-16--15-15-40 INFO txtx::svm::deploy_program] Buffer Ready - Writing to buffer account is complete
+[2026-02-16--15-15-40 INFO txtx::svm::deploy_program] Program Created - Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky has been deployed
+[2026-02-16--15-15-41 INFO txtx::svm::deploy_program] Complete - Ephemeral authority account closed and leftover funds returned to payer
+[2026-02-16--15-15-41 INFO surfpool::cli::simnet] Outputs written to ./.surfpool/runbook-outputs/localnet/deployment_2026-02-16--15-15-41.output.json
+[2026-02-16--15-15-41 INFO surfpool::cli::simnet] Runbook 'deployment' execution completed
+[2026-02-16--15-16-00 INFO surfpool::cli::simnet] Account EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v updated.
+[2026-02-16--15-16-00 INFO surfpool::cli::simnet] Account 6aF1zyyp5m7sVT8PgowJ7MHmvviVi1drmap616iVx9f7 updated.
+[2026-02-16--15-16-00 INFO surfpool::cli::simnet] Account 2pHj2uReELDafdF6VbV6Kv51GWVd9nGtnqS6wHUq7NdX updated.
+[2026-02-16--15-16-00 INFO surfpool::cli::simnet] Account 3mMBMfN4f73LPbq2ayRi4TRTW3iPCrnPdgyZyJAR71PU updated.
+[2026-02-16--15-16-00 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59614.
+[2026-02-16--15-16-01 INFO surfpool::cli::simnet] Account GXrgPUz7TNhiemtEgrQmEZpribhPbDsPHPz86hwM7xkf updated.
+[2026-02-16--15-16-01 INFO surfpool::cli::simnet] Account 6DhP7sZtkSnFH2qqjKbQnHNc2xHqJPVfZaQQYLbixWXA updated.
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Transaction processed 3stmKQxsLAtK662nEoVhq7XySf1NZZGWcGpisNVbbTLmZcALCe7AHCar8v8Hxzgx8ZoQP7EB8ZaqU2EuB9CLnZsN
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeGlobalConfig
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 188227 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Global config initialized
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 16209 of 200000 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-02 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59619.
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Transaction processed J8pPYMKH88iCmWytMJuAqTusBxwGqNundptYmtuM8pyeWz2ruZJ9t2TE2fUB5L1PqCQk9JQqUXJQaN7bAKCj7Lg
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeVaults
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeAccount3
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 186892 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeAccount3
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 172531 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeAccount3
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 161167 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeAccount3
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 145303 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeAccount3
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 129439 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: Instruction: InitializeAccount3
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4241 of 116575 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 104689 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program log: USDC vaults initialized
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 98153 of 200000 compute units
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-02 INFO surfpool::cli::simnet] Account 8XC8HGUjfaGGvofjsR6GTLBCt7XJESoJPXWx4N8Yjupx updated.
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Transaction processed 2aqgWVh5j9oU5gD5GzGDRG62is51bH6bLqrkryiwvhSvgqGLqWacigAbx1iWVNeQHwagEqeBde2FbTKD9EszffpA
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: Instruction: InitializeVobleVault
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: Instruction: InitializeAccount3
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 4188 of 190305 compute units
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: Voble vault initialized: 5iVYe5zxeedWzfPxvSTPCYRMtcKFK7Cen6vHfpiAQkNk
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: Mint: 8XC8HGUjfaGGvofjsR6GTLBCt7XJESoJPXWx4N8Yjupx
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 22215 of 200000 compute units
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Transaction processed 5bDXbQKzdaS7QuJaM67XT5fkkuTnSSPMmaz1EQ4aCCf7JdbdiE8JVAw62CafYitoRyDWK2jEJcFbr3yqB5Jo8zFz
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: Instruction: InitializePeriodLeaderboard
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: 📊 Initializing leaderboard
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period ID: 2026-02-16-l9r7
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period type: 0
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period type enum: Daily
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard data initialized
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Entries: 0 (empty)
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Total players: 0
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Finalized: false
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Created at: 1771226162
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 182539 compute units
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: ✅ ========== LEADERBOARD READY ========== ✅
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7 (Daily)
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Status: Open for submissions
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Players can now compete for top positions!
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Leaderboard will auto-update as games complete
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 21853 of 200000 compute units
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Transaction processed 3hMHzwpg5xryG81N68D2MReMn2VzedBsDpgbBeH5dFxxTHzHQhoGZ2qr3f68ixUNKrhN7W22vyV5kgg9mwPqyz5c
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: Instruction: InitializePeriodLeaderboard
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: 📊 Initializing leaderboard
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period ID: 2026-02-16-l9r7
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period type: 1
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period type enum: Weekly
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard data initialized
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Entries: 0 (empty)
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Total players: 0
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Finalized: false
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Created at: 1771226164
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 179537 compute units
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: ✅ ========== LEADERBOARD READY ========== ✅
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7 (Weekly)
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Status: Open for submissions
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Players can now compete for top positions!
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log:    Leaderboard will auto-update as games complete
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 24855 of 200000 compute units
+[2026-02-16--15-16-03 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Transaction processed 4kyH9rk3HNJFZEWZCrt7M1BgtkNoeDMU11ptwFuLFZafeFwAZJEFWCuvcnRA275NSpJmcmMEGvvWUn8F1cKfb3zh
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: Instruction: InitializePeriodLeaderboard
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: 📊 Initializing leaderboard
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Period ID: 2026-02-16-l9r7
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Period type: 2
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Period type enum: Monthly
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard data initialized
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Entries: 0 (empty)
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Total players: 0
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Finalized: false
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Created at: 1771226164
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 182536 compute units
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: ✅ ========== LEADERBOARD READY ========== ✅
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7 (Monthly)
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Status: Open for submissions
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Players can now compete for top positions!
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log:    Leaderboard will auto-update as games complete
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 21856 of 200000 compute units
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Transaction processed kYs9Q2CfGiDvT7B2PLc8RfRT7gZfYNAZocUr3eNqk8Biw7zpHo1XLtGWVWYuUty6gEbQG5NvJzFhj3R2N9D9Bbt
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: Instruction: InitializeUserProfile
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 186601 compute units
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program log: Profile created
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 16804 of 200000 compute units
+[2026-02-16--15-16-04 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Transaction processed 3aMwYTTzpyiP7gFPQySYJmrmFExDi4GnUkuQKNmggaJ3Qp37LR1ThRKpHuiMRJzvxAhtpoib1YpHcppQm5tnmcMC
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: Instruction: InitializeUserProfile
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 188101 compute units
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: Profile created
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 15304 of 200000 compute units
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Transaction processed 4B7WsU1EqKg6QJDV1RRaQ175ycfudwvSyVEkacSQTx8Eqi7HZFyimHhcvwwhFQGoRphh93FacqLtVz37grbEYuzm
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: Instruction: InitializePeriodLeaderboard
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: 📊 Initializing leaderboard
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Period ID: 2026-02-16
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Period type: 0
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Period type enum: Daily
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard data initialized
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Entries: 0 (empty)
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Total players: 0
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Finalized: false
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Created at: 1771226165
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 182914 compute units
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: ✅ ========== LEADERBOARD READY ========== ✅
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16 (Daily)
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Status: Open for submissions
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Players can now compete for top positions!
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log:    Leaderboard will auto-update as games complete
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 21478 of 200000 compute units
+[2026-02-16--15-16-05 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Transaction processed 3ADa4NJdiSKEcFbA4WNcHeQy3YGLrgL5T9JnU2cJq8ZHTEWNiDQ74Kc4kLeENz4PuSfj9HoHouGKSUiHiDkv4Mzk
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: InitializePeriodLeaderboard
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: 📊 Initializing leaderboard
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period ID: W111
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period type: 1
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period type enum: Weekly
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard data initialized
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Entries: 0 (empty)
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Total players: 0
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Finalized: false
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Created at: 1771226166
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 183082 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: ✅ ========== LEADERBOARD READY ========== ✅
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period: W111 (Weekly)
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Status: Open for submissions
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Players can now compete for top positions!
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Leaderboard will auto-update as games complete
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 21101 of 200000 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Transaction processed 3nh9uxBknFFSA4UrTGKbXmjCEyj62UDfFD3TcjLUoypDXx3acSGseSXZm2fWtVZA2GcXjEe6RFfXQp9QfarNUNS5
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: InitializePeriodLeaderboard
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: 📊 Initializing leaderboard
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period ID: 2026-02
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period type: 2
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period type enum: Monthly
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard data initialized
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Entries: 0 (empty)
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Total players: 0
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Finalized: false
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Created at: 1771226166
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 182955 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: ✅ ========== LEADERBOARD READY ========== ✅
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Period: 2026-02 (Monthly)
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Status: Open for submissions
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Players can now compete for top positions!
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log:    Leaderboard will auto-update as games complete
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 21228 of 200000 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Transaction processed 2d2GXUGgAqN5ZKgoKvxGDwXHbcswUvYMNr7pXaGCKbKTP43nuU17XacyEMBBrRt5Nk5kyL267frziBhE2fZUeR1w
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: BuyTicketAndStartGame
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6200 of 145360 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6200 of 137100 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6200 of 128779 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6200 of 120516 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6200 of 112300 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 97552 of 200000 compute units
+[2026-02-16--15-16-06 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Transaction processed 5FKSsaRMVzSVwWL9AQYTAHSXmKodh2aWs9Zs89yzesfxzn4aDS5xCPraSLh6VKd17hd8XBriX9d9GUPwtrSKs5Yh
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program log: Instruction: InitializeSession
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 15451 of 200000 compute units
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Transaction processed rawfby62h634FaDmCtUDfaEsbbA3PjZzwvXxq1BwGT6kCLHjHGfDCR5DD1mQp5d2wzZobJvQofn6dNXapxrqyXd
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program log: Instruction: InitializeTargetWord
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 21290 of 200000 compute units
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Transaction processed 4wLGKj3TtYzb4gjC6CjiQvZC3urEgwgGRNTYoxnWn1vofHfbA5gErtktsRTNUfxJeWCbzFLBHEkMCcjtnmr2rhek
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program log: Instruction: ResetSession
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program log: Secret word selected
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program log: Session reset with word selected
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 24377 of 200000 compute units
+[2026-02-16--15-16-07 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-08 ERROR surfpool::cli::simnet] Transaction simulation failed: Error processing Instruction 0: custom program error: 0xbc2
+[2026-02-16--15-16-08 ERROR surfpool::cli::simnet] Transaction simulation failed: Error processing Instruction 0: custom program error: 0xbc2
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Account BtCHLuvvrPKMmHis1pVDZyHxVJXqmUU7VWcgkBzbbaDu updated.
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Transaction processed 4mn88wWgerqeuFxc7Z2voTy7Rw3CA2NB4bwcB9PaHVbsRJMjSajfcSPfrcSWRBz8Q5o2DrtcHkYGEgm78hwq2VMj
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: Instruction: FinalizeLeaderboard
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 🏁 Finalizing leaderboard
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    Total players: 2
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    Total entries: 2
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: ✅ Validation passed
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 🔒 Leaderboard locked (finalized)
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    Finalized at: 1771226168
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    No more entries can be added
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 🏆 ========== WINNERS DETERMINED ========== 🏆
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    2 winner(s) from 2 total players
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 184759 compute units
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    🥇 Rank #1: player_1 - 950 points (2pHj2uReELDafdF6VbV6Kv51GWVd9nGtnqS6wHUq7NdX)
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 177162 compute units
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    🥇 Rank #2: player_2 - 800 points (3mMBMfN4f73LPbq2ayRi4TRTW3iPCrnPdgyZyJAR71PU)
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 169838 compute units
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard finalized successfully
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7 (Daily)
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    Winners: 2
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    Total players: 2
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: 💡 Next steps:
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    1. Create winner entitlements (admin)
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    2. Finalize period prizes (admin)
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log:    3. Winners can claim their prizes
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 36270 of 200000 compute units
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Account CN2XqhFbB1qVtnzHtiAFGB82rzf2Yv4tb3MeqUUfLMqw updated.
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Transaction processed RBA2NnF5zvotFDniU1XVdsQwgnmgf9zHhAoxyLiNZtitYTbqjRhQoWShNvG4C3DkKhoHMgM4Lmd764Mg9zBy6Hp
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: Instruction: FinalizeDaily
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program data: tZ3aAIumJ+4FAAAAZGFpbHkPAAAAMjAyNi0wMi0xNi1sOXI3QO8HAAAAAAACAAAAsAwFAAAAAACQ4gIAAAAAAA==
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: Period daily finalized: 2 winners
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 164137 compute units
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 44755 of 200000 compute units
+[2026-02-16--15-16-08 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-09 ERROR surfpool::cli::simnet] Transaction simulation failed: Error processing Instruction 0: custom program error: 0x1787
+[2026-02-16--15-16-09 ERROR surfpool::cli::simnet] Transaction simulation failed: Error processing Instruction 0: custom program error: 0xbc4
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Account FSegnqf6oAunf8jQwwZSyMFgzj6dpr6CvMHbJ2CDrdtM updated.
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Transaction processed 4VS7Zf17w9L9esmb3jGttqRXKew6v98Hk3JAkQDTsbDwiPyKeskZCv9Yu5dMECZhaYqs4LLgJfCPL2LnAJpeK1Sb
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: Instruction: FinalizeLeaderboard
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 🏁 Finalizing leaderboard
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    Total players: 2
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    Total entries: 2
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: ✅ Validation passed
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 🔒 Leaderboard locked (finalized)
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    Finalized at: 1771226169
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    No more entries can be added
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 🏆 ========== WINNERS DETERMINED ========== 🏆
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    2 winner(s) from 2 total players
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 181759 compute units
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    🥇 Rank #1: player_1 - 950 points (2pHj2uReELDafdF6VbV6Kv51GWVd9nGtnqS6wHUq7NdX)
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 174162 compute units
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    🥇 Rank #2: player_2 - 800 points (3mMBMfN4f73LPbq2ayRi4TRTW3iPCrnPdgyZyJAR71PU)
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 166838 compute units
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard finalized successfully
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7 (Weekly)
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    Winners: 2
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    Total players: 2
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: 💡 Next steps:
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    1. Create winner entitlements (admin)
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    2. Finalize period prizes (admin)
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log:    3. Winners can claim their prizes
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 39270 of 200000 compute units
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Account D5GB8ZLp8qVRbcyoS4dSR4cPWcjgrtPQH13bcsqHuCtX updated.
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Transaction processed 2N2nUyZGtddrjNtFDetyRcqT92qCpkQ1ionvJJAVWw7kkoM9aYWRidSSWwpmnacU9wsffwXLchRLrUPdw2xq6YAw
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: Instruction: FinalizeWeekly
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program data: tZ3aAIumJ+4GAAAAd2Vla2x5DwAAADIwMjYtMDItMTYtbDlyN0DvBwAAAAAAAgAAAAjiBAAAAAAAOA0DAAAAAAA=
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: Period weekly finalized: 2 winners
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 167135 compute units
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 41757 of 200000 compute units
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Transaction processed 4XcxFPMDbwCAEZZzeZ9Px5aVRsqGSC8BMf1cR4gMUeEweuosXFQSxCHEH3uWKfheXdXjwoj9xkquMkcgnq5RW4on
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: Instruction: CreateWeeklyWinnerEntitlement
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program log: Entitlement created: rank=1, amount=320008
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 14599 of 200000 compute units
+[2026-02-16--15-16-09 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Transaction processed 4MKaq8eAUZ7oj5ErUYYQQ7T9zBX5N5jCbA6TsYwBQEHhiravJFYmGUuykyZTpYKwqiE1eRbcDsaqKHtY6ZaPAEQR
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program log: Instruction: CreateWeeklyWinnerEntitlement
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program log: Entitlement created: rank=2, amount=199992
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 20599 of 200000 compute units
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Transaction processed 3wu2Zf3zU8GQD7VVU2fkj2yqG9MPtywX3fAY4qKnAytKCpoyKuAwMufspMPfXoPBm2CV3QGar3YJCTVS78cu2Qpb
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program log: Instruction: ClaimWeekly
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 176151 compute units
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program data: 1ZbATMch1CYa+OVIZCluL0VcDQnEfnlqnUvSm7UE8h+Uq+/ianQWCgYAAAB3ZWVrbHkPAAAAMjAyNi0wMi0xNi1sOXI3AQjiBAAAAAAA
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program log: Prize claimed: 320008 USDC
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 34767 of 200000 compute units
+[2026-02-16--15-16-10 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Transaction processed 4i5Y28QoSnX5ruyg8PYVt8HzoVk5a8vMieswU7EyGduzvYE9vopww7GeEQD6qCGhQuCegcehF6qyyw1gs9sBep4J
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: Instruction: ClaimWeekly
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 173367 compute units
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program data: 1ZbATMch1CYpE77Tsa0xkFbcTGgqSORODeC3WfdQfR3MzgG9xbWAZwYAAAB3ZWVrbHkPAAAAMjAyNi0wMi0xNi1sOXI3AjgNAwAAAAAA
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: Prize claimed: 199992 USDC
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 37551 of 200000 compute units
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Account 4wpx1r5wV7MyRCA4xVChunf2W1Q6migB1xyxoruKBbCt updated.
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Transaction processed 5yzhoH9iumyEd3EAgC16Q7XJbaGuf9EoamKQhKYWgk9TgTpXuXTht3voDMnx3bupacVpo8WTD3HWNR8aF5Cr3wrK
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: Instruction: FinalizeLeaderboard
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 🏁 Finalizing leaderboard
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    Total players: 1
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    Total entries: 1
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: ✅ Validation passed
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 🔒 Leaderboard locked (finalized)
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    Finalized at: 1771226171
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    No more entries can be added
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 🏆 ========== WINNERS DETERMINED ========== 🏆
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    1 winner(s) from 1 total players
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 185121 compute units
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    🥇 Rank #1: player_1 - 1750 points (2pHj2uReELDafdF6VbV6Kv51GWVd9nGtnqS6wHUq7NdX)
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 177795 compute units
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard finalized successfully
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-l9r7 (Monthly)
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    Winners: 1
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    Total players: 1
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: 💡 Next steps:
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    1. Create winner entitlements (admin)
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    2. Finalize period prizes (admin)
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log:    3. Winners can claim their prizes
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 27897 of 200000 compute units
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Account HqL7efYQvGuL48EJraWsfi6vYBmDYjSGFAx4bPXQACGW updated.
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Transaction processed 2p3LN881XFTKf6HXLf9QDUf8uK3xfSTUkLpzXF5cZx3ERN7tfKK2wwmStQpKzUG2VmURE45AgiF4KzeFama3pWFp
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: Instruction: FinalizeMonthly
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program data: tZ3aAIumJ+4HAAAAbW9udGhseQ8AAAAyMDI2LTAyLTE2LWw5cjdA7wcAAAAAAAEAAABA7wcAAAAAAA==
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: Period monthly finalized: 1 winners
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 173782 compute units
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 34591 of 200000 compute units
+[2026-02-16--15-16-11 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Transaction processed 5rF5dEuZLDirt71Kb3wHjuEgXhNsyG5Pwg42Y7oHmRZUzVrJsDs5fWoRiTpGYGaWfYK6ATNpUjWK5AEPdRN5PGci
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program log: Instruction: CreateMonthlyWinnerEntitlement
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program log: Entitlement created: rank=1, amount=520000
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 14531 of 200000 compute units
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Transaction processed 1iSbCNqeuvmSHkSKhtQCiXt5b3g5q1otEGEZq9UeALzVUx1NnneWMaBAL7tAooBp7D7Yz9PT1pwGJWjGdV4RUN
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program log: Instruction: ClaimMonthly
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 176148 compute units
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program data: 1ZbATMch1CYa+OVIZCluL0VcDQnEfnlqnUvSm7UE8h+Uq+/ianQWCgcAAABtb250aGx5DwAAADIwMjYtMDItMTYtbDlyNwFA7wcAAAAAAA==
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program log: Prize claimed: 520000 USDC
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 34771 of 200000 compute units
+[2026-02-16--15-16-12 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Transaction processed dkQJti9Q6EReSHWgXju8HmcP2L2DXi8GYpLABiHyh7VfDohbAhLZuTUuRrsF9ktNbA3ASiBakKCkSLRoy3f4nW6
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: Instruction: SetWeeklyParticipantsRoot
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: 📋 Merkle root set for 2026-02-16-l9r7 with 3 participants
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 12819 of 200000 compute units
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Transaction processed xxR1g3ZD4axiirJYwHPYzuQYoHXx4UkJkk1z7h5UFVLQ1hvrnctrpzSdksvxfcpBB6jurSXojSXBEUYGfLhLbc2
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: Instruction: InitializeLuckyDrawState
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: 🎰 Lucky draw state initialized for period: 2026-02-16-l9r7
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 12770 of 200000 compute units
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Account DssB153bFHjnQEU7NdBFxn4pfmbFrE8NGGNphPfBLwXU updated.
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Account 4RQKPvenLTD2H7v12ypKkTmU82T97qZ3tcUGxAwdq99P updated.
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Transaction processed 3BzSAg7WbMQ7W1sjTdWoDhC4kgTtiimzX5tg9U7GWXbeg4L4kbVj2vBRMN5mEGvb4BenwnzArsisp4v75co7rQAy
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: Instruction: ClaimLuckyDrawPrize
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: Winner verified at index 0 in Merkle tree
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 161901 compute units
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 153096 compute units
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program log: Lucky Draw: 100000 tokens to player_1
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 53413 of 200000 compute units
+[2026-02-16--15-16-13 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Account 2SLfrqM8yVFcXpnWx89jJWZ81dhu4SzfH7bLsPefBh9S updated.
+[2026-02-16--15-16-14 ERROR surfpool::cli::simnet] Transaction simulation failed: Error processing Instruction 0: custom program error: 0xbc4
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Transaction processed 5zqHKru7BWU4DZ679aypwohvkAUPBdzQfhZ6omMcKzRsw7CH27V6h9SoPuqXpZv6bzMpZeVQ1wFgKrsKtRLXAHPh
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log: Instruction: InitializePeriodLeaderboard
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 invoke [2]
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program 11111111111111111111111111111111 success
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log: 📊 Initializing leaderboard
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Period ID: 2026-02-16-0r2i
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Period type: 0
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Period type enum: Daily
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard data initialized
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Entries: 0 (empty)
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Total players: 0
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Finalized: false
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Created at: 1771226174
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 179539 compute units
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log: ✅ ========== LEADERBOARD READY ========== ✅
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-0r2i (Daily)
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Status: Open for submissions
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Players can now compete for top positions!
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log:    Leaderboard will auto-update as games complete
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 24853 of 200000 compute units
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-14 INFO parity_ws::io] Accepted a new tcp connection from 127.0.0.1:59637.
+[2026-02-16--15-16-14 INFO surfpool::cli::simnet] Account 4bBh8qQcn32puwnkECnBrE8w6FKTYSxNAW63teXEcjy4 updated.
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Transaction processed 4r7RfZShpURmrX56RwtE1Kq1iRgofTdTA4D7EBpB1BLdda3KjUNUWQGC5nRtMzo6C1TrqpsgQmcsY49FVY8S5n7D
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: Instruction: FinalizeLeaderboard
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 🏁 Finalizing leaderboard
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-0r2i
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    Total players: 1
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    Total entries: 1
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: ✅ Validation passed
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 🔒 Leaderboard locked (finalized)
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    Finalized at: 1771226175
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    No more entries can be added
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 🏆 ========== WINNERS DETERMINED ========== 🏆
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    1 winner(s) from 1 total players
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 182121 compute units
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    🥇 Rank #1: player_1 - 500 points (2pHj2uReELDafdF6VbV6Kv51GWVd9nGtnqS6wHUq7NdX)
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: ==========================================
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 174797 compute units
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: ✅ Leaderboard finalized successfully
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    Period: 2026-02-16-0r2i (Daily)
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    Winners: 1
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    Total players: 1
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log: 💡 Next steps:
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    1. Create winner entitlements (admin)
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    2. Finalize period prizes (admin)
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program log:    3. Winners can claim their prizes
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 30895 of 200000 compute units
+[2026-02-16--15-16-15 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-19 INFO surfpool::cli::simnet] Transaction processed 28ybKjanoeHp3ZjsmtjUo9kckewn2BB1JE21bcG7MZfxnYbFPAR3TCSCE4AptVv5mXfmYxmtxww9ZEvE6YGfUkSW
+[2026-02-16--15-16-19 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-19 INFO surfpool::cli::simnet] Program log: Instruction: SetConfig
+[2026-02-16--15-16-19 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 6051 of 200000 compute units
+[2026-02-16--15-16-19 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Account WexNa3PQ2BYPyAxN7GRmKvHHdRFJYHxvdmPWVu1HjeD updated.
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Account 6aF1zyyp5m7sVT8PgowJ7MHmvviVi1drmap616iVx9f7 updated.
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Transaction processed 5aoxm9jMizaNaAigyRArwdjKHwFaGJaiaCz3eZEXeQ4iSH99k9MyuovpnsEBNWhrwBPHzMXCn4NAiaKVRzwGyMxE
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program log: Instruction: WithdrawPlatformRevenue
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6109 of 183318 compute units
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 175006 compute units
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program log: Withdrawn 150000 USDC
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 28002 of 200000 compute units
+[2026-02-16--15-16-24 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Account BXJdu5poHSEKfsrFt8vKnXGgCLwLNzkDfpiVjQyfLaAN updated.
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Account 5iVYe5zxeedWzfPxvSTPCYRMtcKFK7Cen6vHfpiAQkNk updated.
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Account HJBC1eThsfdJ9fivwYabo5ayyrHr9x52Fb6A7hVq3s9U updated.
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Transaction processed 3LW6UmMZZWmS4yqVYC85xEbSAUWja6y21fu8PtfH4zEsBizbhYQeYX3E2sCujznbjemoF3z6cuVKzTPJFRPQ4DMb
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [1]
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program log: Instruction: TradeActivityPoints
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program log: Instruction: TransferChecked
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 6056 of 183481 compute units
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky invoke [2]
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 2179 of 175503 compute units
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program log: ✅ Traded 5 points for 2500 Voble tokens
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky consumed 28569 of 200000 compute units
+[2026-02-16--15-16-29 INFO surfpool::cli::simnet] Program AM6pvJsAGLgFHyDKQ5ar8SgpnH6tBo7EWVgP1Jc2zBky success
+[2026-02-16--15-16-34 INFO surfpool::cli::simnet] Account Ghy8kQPCdRG7Jqr5Y1Z9A952PV1Ex9GVYnTDy7NEEsJD updated.
